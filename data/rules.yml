@@ -1,0 +1,156 @@
+version: "3.1"
+
+rules:
+
+# Basic interaction rules
+- rule: Greet user
+  steps:
+  - intent: greet
+  - action: utter_greet
+
+- rule: Say goodbye
+  steps:
+  - intent: goodbye
+  - action: utter_goodbye
+
+- rule: Thank user
+  steps:
+  - intent: thanks
+  - action: utter_you_are_welcome
+
+- rule: Bot challenge response
+  steps:
+  - intent: bot_challenge
+  - action: utter_iamabot
+
+- rule: Provide help overview
+  steps:
+  - intent: ask_help
+  - action: utter_help_overview
+
+# Budget and financial planning rules
+- rule: Provide budget tips
+  steps:
+  - intent: ask_budget_tips
+  - action: utter_budget_tips
+
+- rule: Calculate budget
+  steps:
+  - intent: ask_budget_calc
+  - action: action_budget_calculator
+
+- rule: Expense tracking advice
+  steps:
+  - intent: ask_expense_tracking
+  - action: utter_expense_tracking
+
+# Investment rules
+- rule: Provide investment basics
+  steps:
+  - intent: ask_investment_basics
+  - action: utter_investment_basics
+
+- rule: SIP planning advice
+  steps:
+  - intent: ask_sip_planning
+  - action: utter_sip_planning
+
+- rule: Portfolio advice
+  steps:
+  - intent: ask_portfolio_advice
+  - action: action_portfolio_advisor
+
+- rule: Retirement planning
+  steps:
+  - intent: ask_retirement_planning
+  - action: action_retirement_calculator
+
+# Savings rules
+- rule: Provide saving methods
+  steps:
+  - intent: ask_saving_methods
+  - action: utter_saving_methods
+
+- rule: Emergency fund calculation
+  steps:
+  - intent: ask_emergency_fund
+  - action: action_emergency_fund_calculator
+
+- rule: Savings goal planning
+  steps:
+  - intent: ask_saving_goals
+  - action: action_savings_goal_planner
+
+# Currency and market rules
+- rule: Currency conversion
+  steps:
+  - intent: ask_currency_convert
+  - action: action_currency_convert
+
+- rule: Market trends analysis
+  steps:
+  - intent: ask_market_trends
+  - action: utter_market_analysis
+
+# Loan and credit rules
+- rule: Loan advice
+  steps:
+  - intent: ask_loan_advice
+  - action: utter_loan_advice
+
+- rule: EMI calculation
+  steps:
+  - intent: ask_emi_calculation
+  - action: action_emi_calculator
+
+- rule: Credit score advice
+  steps:
+  - intent: ask_credit_score
+  - action: utter_credit_score_advice
+
+# Tax and insurance rules
+- rule: Tax planning
+  steps:
+  - intent: ask_tax_planning
+  - action: action_tax_calculator
+
+- rule: Insurance advice
+  steps:
+  - intent: ask_insurance_advice
+  - action: action_insurance_calculator
+
+# Specialized finance rules
+- rule: Student finance tips
+  steps:
+  - intent: ask_student_finance
+  - action: utter_student_finance_tips
+
+- rule: Business finance advice
+  steps:
+  - intent: ask_business_finance
+  - action: utter_business_finance_advice
+
+- rule: Crypto investment advice
+  steps:
+  - intent: ask_crypto_advice
+  - action: utter_crypto_advice
+
+- rule: Real estate advice
+  steps:
+  - intent: ask_real_estate
+  - action: utter_real_estate_advice
+
+- rule: Financial literacy
+  steps:
+  - intent: ask_financial_literacy
+  - action: utter_financial_literacy
+
+- rule: Financial tools recommendation
+  steps:
+  - intent: ask_financial_tools
+  - action: utter_financial_tools
+
+- rule: Grading criteria response
+  steps:
+  - intent: ask_grading_criteria
+  - action: utter_grading_criteria

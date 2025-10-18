@@ -1,0 +1,363 @@
+version: "3.1"
+
+stories:
+
+# Basic greeting and introduction flows
+- story: simple greeting
+  steps:
+  - intent: greet
+  - action: utter_greet
+
+- story: greet and budget tips
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: ask_budget_tips
+  - action: utter_budget_tips
+
+- story: greet and ask what bot can do
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: ask_help
+  - action: utter_help_overview
+
+- story: bot challenge and capabilities
+  steps:
+  - intent: bot_challenge
+  - action: utter_iamabot
+  - intent: ask_help
+  - action: utter_help_overview
+
+# Budget planning flows
+- story: budget calculation flow
+  steps:
+  - intent: ask_budget_calc
+  - action: action_budget_calculator
+  - intent: thanks
+  - action: utter_you_are_welcome
+
+- story: budget tips and calculation
+  steps:
+  - intent: ask_budget_tips
+  - action: utter_budget_tips
+  - intent: ask_budget_calc
+  - action: action_budget_calculator
+
+- story: comprehensive budget planning
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: ask_budget_tips
+  - action: utter_budget_tips
+  - intent: ask_budget_calc
+  - action: action_budget_calculator
+  - intent: ask_expense_tracking
+  - action: utter_expense_tracking
+  - intent: thanks
+  - action: utter_you_are_welcome
+
+# Currency conversion flows
+- story: currency conversion
+  steps:
+  - intent: ask_currency_convert
+  - action: action_currency_convert
+
+- story: multiple currency conversions
+  steps:
+  - intent: ask_currency_convert
+  - action: action_currency_convert
+  - intent: ask_currency_convert
+  - action: action_currency_convert
+  - intent: thanks
+  - action: utter_you_are_welcome
+
+# Investment planning flows
+- story: investment basics inquiry
+  steps:
+  - intent: ask_investment_basics
+  - action: utter_investment_basics
+  - intent: ask_portfolio_advice
+  - action: action_portfolio_advisor
+
+- story: comprehensive investment planning
+  steps:
+  - intent: ask_investment_basics
+  - action: utter_investment_basics
+  - intent: ask_sip_planning
+  - action: utter_sip_planning
+  - intent: ask_portfolio_advice
+  - action: action_portfolio_advisor
+  - intent: affirm
+  - action: utter_investment_encouragement
+
+- story: retirement planning flow
+  steps:
+  - intent: ask_retirement_planning
+  - action: action_retirement_calculator
+  - intent: ask_investment_basics
+  - action: utter_investment_basics
+  - intent: ask_sip_planning
+  - action: utter_sip_planning
+
+# Savings and emergency fund flows
+- story: emergency fund planning
+  steps:
+  - intent: ask_emergency_fund
+  - action: action_emergency_fund_calculator
+  - intent: ask_saving_methods
+  - action: utter_saving_methods
+
+- story: savings goal setting
+  steps:
+  - intent: ask_saving_goals
+  - action: action_savings_goal_planner
+  - intent: ask_saving_methods
+  - action: utter_saving_methods
+  - intent: ask_sip_planning
+  - action: utter_sip_planning
+
+- story: comprehensive savings planning
+  steps:
+  - intent: ask_saving_methods
+  - action: utter_saving_methods
+  - intent: ask_emergency_fund
+  - action: action_emergency_fund_calculator
+  - intent: ask_saving_goals
+  - action: action_savings_goal_planner
+  - intent: thanks
+  - action: utter_you_are_welcome
+
+# Loan and credit flows
+- story: loan advice and EMI calculation
+  steps:
+  - intent: ask_loan_advice
+  - action: utter_loan_advice
+  - intent: ask_emi_calculation
+  - action: action_emi_calculator
+
+- story: credit score improvement
+  steps:
+  - intent: ask_credit_score
+  - action: utter_credit_score_advice
+  - intent: ask_loan_advice
+  - action: utter_loan_advice
+
+- story: comprehensive loan planning
+  steps:
+  - intent: ask_loan_advice
+  - action: utter_loan_advice
+  - intent: ask_emi_calculation
+  - action: action_emi_calculator
+  - intent: ask_credit_score
+  - action: utter_credit_score_advice
+  - intent: affirm
+  - action: utter_loan_encouragement
+
+# Tax planning flows
+- story: tax planning advice
+  steps:
+  - intent: ask_tax_planning
+  - action: action_tax_calculator
+  - intent: ask_investment_basics
+  - action: utter_investment_basics
+
+- story: tax saving and investment
+  steps:
+  - intent: ask_tax_planning
+  - action: action_tax_calculator
+  - intent: ask_sip_planning
+  - action: utter_sip_planning
+  - intent: thanks
+  - action: utter_you_are_welcome
+
+# Insurance planning flows
+- story: insurance advice
+  steps:
+  - intent: ask_insurance_advice
+  - action: action_insurance_calculator
+  - intent: ask_emergency_fund
+  - action: action_emergency_fund_calculator
+
+# Student finance flows
+- story: student financial planning
+  steps:
+  - intent: ask_student_finance
+  - action: utter_student_finance_tips
+  - intent: ask_budget_calc
+  - action: action_budget_calculator
+  - intent: ask_saving_methods
+  - action: utter_saving_methods
+
+- story: student loan and education funding
+  steps:
+  - intent: ask_student_finance
+  - action: utter_student_finance_tips
+  - intent: ask_loan_advice
+  - action: utter_loan_advice
+  - intent: ask_emi_calculation
+  - action: action_emi_calculator
+
+# Business finance flows
+- story: startup finance planning
+  steps:
+  - intent: ask_business_finance
+  - action: utter_business_finance_advice
+  - intent: ask_loan_advice
+  - action: utter_loan_advice
+
+- story: business budgeting
+  steps:
+  - intent: ask_business_finance
+  - action: utter_business_finance_advice
+  - intent: ask_budget_tips
+  - action: utter_budget_tips
+  - intent: ask_expense_tracking
+  - action: utter_expense_tracking
+
+# Market and investment analysis flows
+- story: market trends and investment
+  steps:
+  - intent: ask_market_trends
+  - action: utter_market_analysis
+  - intent: ask_investment_basics
+  - action: utter_investment_basics
+  - intent: ask_portfolio_advice
+  - action: action_portfolio_advisor
+
+# Crypto investment flows
+- story: cryptocurrency investment advice
+  steps:
+  - intent: ask_crypto_advice
+  - action: utter_crypto_advice
+  - intent: ask_portfolio_advice
+  - action: action_portfolio_advisor
+
+# Real estate investment flows
+- story: real estate investment planning
+  steps:
+  - intent: ask_real_estate
+  - action: utter_real_estate_advice
+  - intent: ask_loan_advice
+  - action: utter_loan_advice
+  - intent: ask_emi_calculation
+  - action: action_emi_calculator
+
+# Financial literacy and education flows
+- story: financial education journey
+  steps:
+  - intent: ask_financial_literacy
+  - action: utter_financial_literacy
+  - intent: ask_budget_tips
+  - action: utter_budget_tips
+  - intent: ask_investment_basics
+  - action: utter_investment_basics
+  - intent: ask_saving_methods
+  - action: utter_saving_methods
+
+# Financial tools recommendation flows
+- story: financial tools and apps
+  steps:
+  - intent: ask_financial_tools
+  - action: utter_financial_tools
+  - intent: ask_expense_tracking
+  - action: utter_expense_tracking
+
+# Complex multi-topic flows
+- story: complete financial planning session
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: ask_budget_calc
+  - action: action_budget_calculator
+  - intent: ask_emergency_fund
+  - action: action_emergency_fund_calculator
+  - intent: ask_investment_basics
+  - action: utter_investment_basics
+  - intent: ask_sip_planning
+  - action: utter_sip_planning
+  - intent: ask_tax_planning
+  - action: action_tax_calculator
+  - intent: thanks
+  - action: utter_you_are_welcome
+  - intent: goodbye
+  - action: utter_goodbye
+
+- story: investment and loan planning
+  steps:
+  - intent: ask_investment_basics
+  - action: utter_investment_basics
+  - intent: ask_loan_advice
+  - action: utter_loan_advice
+  - intent: ask_emi_calculation
+  - action: action_emi_calculator
+  - intent: ask_portfolio_advice
+  - action: action_portfolio_advisor
+  - intent: affirm
+  - action: utter_investment_encouragement
+
+- story: savings and insurance planning
+  steps:
+  - intent: ask_saving_goals
+  - action: action_savings_goal_planner
+  - intent: ask_insurance_advice
+  - action: action_insurance_calculator
+  - intent: ask_emergency_fund
+  - action: action_emergency_fund_calculator
+  - intent: thanks
+  - action: utter_you_are_welcome
+
+- story: student to professional transition
+  steps:
+  - intent: ask_student_finance
+  - action: utter_student_finance_tips
+  - intent: ask_investment_basics
+  - action: utter_investment_basics
+  - intent: ask_retirement_planning
+  - action: action_retirement_calculator
+  - intent: ask_insurance_advice
+  - action: action_insurance_calculator
+
+# Error handling and fallback flows
+- story: confused user gets help
+  steps:
+  - intent: ask_help
+  - action: utter_help_overview
+  - intent: ask_budget_tips
+  - action: utter_budget_tips
+
+- story: thanks and more help
+  steps:
+  - intent: thanks
+  - action: utter_you_are_welcome
+  - intent: ask_help
+  - action: utter_help_overview
+
+- story: deny and alternative suggestion
+  steps:
+  - intent: ask_investment_basics
+  - action: utter_investment_basics
+  - intent: deny
+  - action: utter_alternative_suggestions
+
+# Simple goodbye flows
+- story: quick goodbye
+  steps:
+  - intent: goodbye
+  - action: utter_goodbye
+
+- story: thanks and goodbye
+  steps:
+  - intent: thanks
+  - action: utter_you_are_welcome
+  - intent: goodbye
+  - action: utter_goodbye
+
+- story: complete session end
+  steps:
+  - intent: ask_budget_calc
+  - action: action_budget_calculator
+  - intent: thanks
+  - action: utter_you_are_welcome
+  - intent: goodbye
+  - action: utter_goodbye

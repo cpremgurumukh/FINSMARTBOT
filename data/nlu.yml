@@ -1,0 +1,421 @@
+version: "3.1"
+
+nlu:
+# Greetings and basic interactions
+- intent: greet
+  examples: |
+    - hi
+    - hello
+    - hey there
+    - good morning
+    - good evening
+    - hi finbot
+    - hello there
+    - hey financial assistant
+    - greetings
+    - hiya
+
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - see you later
+    - talk to you later
+    - catch you later
+    - thanks, bye
+    - that's all for now
+    - farewell
+    - see you
+    - adios
+
+- intent: thanks
+  examples: |
+    - thanks
+    - thank you
+    - thank you so much
+    - appreciate it
+    - thanks a lot
+    - much appreciated
+    - grateful
+    - cheers
+    - awesome, thanks
+    - perfect, thank you
+
+- intent: affirm
+  examples: |
+    - yes
+    - yeah
+    - yep
+    - sure
+    - absolutely
+    - correct
+    - that's right
+    - indeed
+    - of course
+    - definitely
+
+- intent: deny
+  examples: |
+    - no
+    - nope
+    - not really
+    - no thanks
+    - definitely not
+    - I don't think so
+    - negative
+    - nah
+    - not interested
+    - never mind
+
+- intent: ask_help
+  examples: |
+    - help me
+    - I need help
+    - can you help
+    - assist me
+    - I'm lost
+    - what can you do
+    - help please
+    - I need assistance
+    - guide me
+    - support
+
+# Budgeting and Financial Planning
+- intent: ask_budget_tips
+  examples: |
+    - give me budgeting tips
+    - how should I budget my money
+    - help me make a budget
+    - budgeting advice for students
+    - budget planning tips
+    - how to manage money better
+    - financial planning advice
+    - money management tips
+    - budgeting strategies
+    - how to create a budget
+    - budget guidelines
+    - personal finance budgeting
+
+- intent: ask_budget_calc
+  examples: |
+    - I earn [30000](income) per month, how should I split it
+    - help me allocate [20000](income) monthly income
+    - budget planner for income [15000](income)
+    - split my salary [25000](income)
+    - I make [40000](income) a month, budget it
+    - my monthly income is [35000](income)
+    - calculate budget for [50000](income) salary
+    - income [22000](income) monthly budget
+    - budget breakdown for [18000](income)
+    - I earn [60000](income) rupees monthly
+
+- intent: ask_expense_tracking
+  examples: |
+    - how to track expenses
+    - expense tracking methods
+    - ways to monitor spending
+    - track my daily expenses
+    - expense management tips
+    - how to record expenses
+    - spending tracker advice
+    - monitor my money flow
+    - keep track of purchases
+    - expense categorization
+
+# Savings and Emergency Fund
+- intent: ask_saving_methods
+  examples: |
+    - how can I save money
+    - tips to save money each month
+    - ways to save on food
+    - how to build savings
+    - money saving strategies
+    - save on daily expenses
+    - reduce monthly costs
+    - cost cutting tips
+    - frugal living advice
+    - save more money
+
+- intent: ask_emergency_fund
+  examples: |
+    - what is an emergency fund
+    - how much should my emergency fund be
+    - emergency fund advice
+    - emergency savings tips
+    - build emergency fund
+    - rainy day fund
+    - financial emergency preparation
+    - emergency money planning
+    - contingency fund advice
+    - crisis fund planning
+
+- intent: ask_saving_goals
+  examples: |
+    - help me set saving goals
+    - savings target planning
+    - how to save for vacation
+    - save for house down payment
+    - retirement savings goals
+    - short term saving goals
+    - long term savings plan
+    - save for car purchase
+    - wedding savings plan
+    - education fund planning
+
+# Investment and Wealth Building
+- intent: ask_investment_basics
+  examples: |
+    - how do I start investing
+    - investment basics for beginners
+    - what is mutual fund
+    - should I invest in stocks or mutual funds
+    - investment guide for students
+    - beginner investment advice
+    - where to invest money
+    - investment options in India
+    - stock market basics
+    - mutual fund vs stocks
+
+- intent: ask_portfolio_advice
+  examples: |
+    - suggest investment portfolio
+    - asset allocation advice
+    - diversification strategy
+    - portfolio balancing tips
+    - investment mix recommendation
+    - risk assessment for portfolio
+    - conservative investment plan
+    - aggressive investment strategy
+    - balanced portfolio advice
+    - wealth building portfolio
+
+- intent: ask_sip_planning
+  examples: |
+    - what is SIP
+    - systematic investment plan
+    - SIP calculator
+    - monthly SIP amount
+    - SIP vs lump sum
+    - best SIP plans
+    - SIP investment strategy
+    - rupee cost averaging
+    - SIP portfolio planning
+    - automated investing
+
+- intent: ask_retirement_planning
+  examples: |
+    - retirement planning advice
+    - how much to save for retirement
+    - retirement fund calculation
+    - pension planning tips
+    - retirement corpus planning
+    - early retirement strategy
+    - retirement investment options
+    - provident fund advice
+    - retirement age planning
+    - post retirement income
+
+# Loans and Credit
+- intent: ask_loan_advice
+  examples: |
+    - personal loan advice
+    - should I take a loan
+    - loan eligibility criteria
+    - home loan planning
+    - education loan guidance
+    - car loan vs personal loan
+    - loan comparison advice
+    - EMI calculation help
+    - loan repayment strategy
+    - credit score improvement
+
+- intent: ask_emi_calculation
+  examples: |
+    - calculate EMI for [500000](amount) loan
+    - EMI calculator
+    - loan EMI for [10](years) years
+    - monthly payment for [300000](amount) loan
+    - home loan EMI calculation
+    - car loan EMI planning
+    - personal loan EMI
+    - EMI affordability check
+    - loan payment calculation
+    - interest rate impact on EMI
+
+- intent: ask_credit_score
+  examples: |
+    - what is credit score
+    - how to improve credit score
+    - credit score checking
+    - credit report analysis
+    - CIBIL score improvement
+    - credit history building
+    - credit score factors
+    - bad credit repair
+    - credit score maintenance
+    - credit utilization tips
+
+# Currency and Market
+- intent: ask_currency_convert
+  examples: |
+    - convert [100](amount) [USD](from_currency) to [INR](to_currency)
+    - how much is [50](amount) [dollars](from_currency) in [rupees](to_currency)
+    - convert [200](amount) [EUR](from_currency) to [USD](to_currency)
+    - currency conversion [10](amount) [GBP](from_currency) to [INR](to_currency)
+    - [500](amount) [USD](from_currency) in [Indian rupees](to_currency)
+    - exchange rate [USD](from_currency) to [INR](to_currency)
+    - [1000](amount) [rupees](from_currency) to [dollars](to_currency)
+    - foreign exchange [EUR](from_currency) [INR](to_currency)
+    - [75](amount) [pounds](from_currency) to [rupees](to_currency)
+    - currency calculator [AUD](from_currency) [INR](to_currency)
+
+- intent: ask_market_trends
+  examples: |
+    - stock market trends
+    - market analysis today
+    - investment market updates
+    - share market performance
+    - market volatility advice
+    - bull vs bear market
+    - market timing strategy
+    - economic indicators impact
+    - market cycle understanding
+    - investment market risks
+
+# Tax Planning and Financial Literacy
+- intent: ask_tax_planning
+  examples: |
+    - tax saving tips
+    - income tax planning
+    - tax deduction advice
+    - 80C investments
+    - tax saving instruments
+    - tax planning strategy
+    - reduce tax liability
+    - tax efficient investments
+    - tax optimization planning
+    - annual tax planning
+
+- intent: ask_financial_literacy
+  examples: |
+    - financial education basics
+    - money management skills
+    - financial literacy importance
+    - basic finance concepts
+    - financial planning fundamentals
+    - money mindset development
+    - financial goal setting
+    - wealth creation principles
+    - financial independence guide
+    - smart money habits
+
+# Insurance and Risk Management
+- intent: ask_insurance_advice
+  examples: |
+    - life insurance planning
+    - health insurance guidance
+    - insurance coverage advice
+    - term vs endowment policy
+    - insurance need calculation
+    - family insurance planning
+    - insurance premium planning
+    - insurance claim process
+    - insurance policy comparison
+    - risk management through insurance
+
+# Business and Entrepreneurship
+- intent: ask_business_finance
+  examples: |
+    - startup funding advice
+    - business loan guidance
+    - entrepreneurship finance
+    - small business accounting
+    - business cash flow management
+    - startup investment planning
+    - business expense tracking
+    - revenue planning strategy
+    - business financial planning
+    - freelancer finance tips
+
+# Student-specific Financial Queries
+- intent: ask_student_finance
+  examples: |
+    - student budget planning
+    - college expense management
+    - student loan advice
+    - part-time income planning
+    - student savings strategies
+    - education funding options
+    - student credit card advice
+    - internship income planning
+    - scholarship financial planning
+    - student financial independence
+
+# Crypto and Alternative Investments
+- intent: ask_crypto_advice
+  examples: |
+    - cryptocurrency investment
+    - bitcoin investment advice
+    - crypto portfolio planning
+    - blockchain investment guide
+    - digital currency basics
+    - crypto vs traditional investment
+    - cryptocurrency risks
+    - crypto tax implications
+    - altcoin investment strategy
+    - crypto market analysis
+
+# Real Estate Investment
+- intent: ask_real_estate
+  examples: |
+    - real estate investment advice
+    - property investment planning
+    - home buying vs renting
+    - real estate portfolio
+    - property investment returns
+    - real estate market analysis
+    - property investment risks
+    - commercial vs residential property
+    - real estate investment trusts
+    - property investment strategy
+
+# Financial Tools and Apps
+- intent: ask_financial_tools
+  examples: |
+    - financial planning apps
+    - budgeting tools recommendation
+    - investment tracking apps
+    - expense management software
+    - financial calculator tools
+    - money management platforms
+    - portfolio tracking tools
+    - financial planning software
+    - banking apps comparison
+    - fintech recommendations
+
+# Bot Challenge and Information
+- intent: bot_challenge
+  examples: |
+    - are you a bot
+    - are you human
+    - what are you
+    - who are you
+    - are you real
+    - are you a robot
+    - what kind of bot are you
+    - tell me about yourself
+    - bot information
+    - artificial intelligence
+
+- intent: ask_grading_criteria
+  examples: |
+    - how will this assignment be graded
+    - grading rubric
+    - what are the evaluation criteria
+    - assignment assessment
+    - evaluation methodology
+    - grading standards
+    - assessment criteria
+    - marking scheme
+    - evaluation parameters
+    - performance metrics

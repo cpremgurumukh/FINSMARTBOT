@@ -1,0 +1,52 @@
+[
+  {
+    "tag_name": "entity",
+    "ids_to_tags": {
+      "1": "B-amount",
+      "2": "I-amount",
+      "3": "L-amount",
+      "4": "U-amount",
+      "5": "B-from_currency",
+      "6": "I-from_currency",
+      "7": "L-from_currency",
+      "8": "U-from_currency",
+      "9": "B-income",
+      "10": "I-income",
+      "11": "L-income",
+      "12": "U-income",
+      "13": "B-to_currency",
+      "14": "I-to_currency",
+      "15": "L-to_currency",
+      "16": "U-to_currency",
+      "17": "B-years",
+      "18": "I-years",
+      "19": "L-years",
+      "20": "U-years",
+      "0": "O"
+    },
+    "tags_to_ids": {
+      "B-amount": 1,
+      "I-amount": 2,
+      "L-amount": 3,
+      "U-amount": 4,
+      "B-from_currency": 5,
+      "I-from_currency": 6,
+      "L-from_currency": 7,
+      "U-from_currency": 8,
+      "B-income": 9,
+      "I-income": 10,
+      "L-income": 11,
+      "U-income": 12,
+      "B-to_currency": 13,
+      "I-to_currency": 14,
+      "L-to_currency": 15,
+      "U-to_currency": 16,
+      "B-years": 17,
+      "I-years": 18,
+      "L-years": 19,
+      "U-years": 20,
+      "O": 0
+    },
+    "num_tags": 21
+  }
+]

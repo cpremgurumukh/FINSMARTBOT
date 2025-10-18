@@ -1,0 +1,458 @@
+version: "3.1"
+
+intents:
+  # Basic interactions
+  - greet
+  - goodbye
+  - thanks
+  - affirm
+  - deny
+  - ask_help
+  - bot_challenge
+  
+  # Budget and financial planning
+  - ask_budget_tips
+  - ask_budget_calc
+  - ask_expense_tracking
+  
+  # Savings and emergency fund
+  - ask_saving_methods
+  - ask_emergency_fund
+  - ask_saving_goals
+  
+  # Investment and wealth building
+  - ask_investment_basics
+  - ask_portfolio_advice
+  - ask_sip_planning
+  - ask_retirement_planning
+  
+  # Currency and market
+  - ask_currency_convert
+  - ask_market_trends
+  
+  # Loans and credit
+  - ask_loan_advice
+  - ask_emi_calculation
+  - ask_credit_score
+  
+  # Tax and insurance
+  - ask_tax_planning
+  - ask_insurance_advice
+  
+  # Specialized finance
+  - ask_student_finance
+  - ask_business_finance
+  - ask_crypto_advice
+  - ask_real_estate
+  - ask_financial_literacy
+  - ask_financial_tools
+  - ask_grading_criteria
+
+entities:
+  - amount
+  - income
+  - from_currency
+  - to_currency
+  - years
+  - percentage
+  - age
+  - expense_type
+  - investment_type
+  - risk_level
+
+slots:
+  amount:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_entity
+      entity: amount
+  
+  income:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_entity
+      entity: income
+  
+  from_currency:
+    type: text
+    influence_conversation: false
+    mappings:
+    - type: from_entity
+      entity: from_currency
+  
+  to_currency:
+    type: text
+    influence_conversation: false
+    mappings:
+    - type: from_entity
+      entity: to_currency
+  
+  years:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_entity
+      entity: years
+  
+  percentage:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_entity
+      entity: percentage
+  
+  age:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_entity
+      entity: age
+  
+  expense_type:
+    type: text
+    influence_conversation: false
+    mappings:
+    - type: from_entity
+      entity: expense_type
+  
+  investment_type:
+    type: text
+    influence_conversation: false
+    mappings:
+    - type: from_entity
+      entity: investment_type
+  
+  risk_level:
+    type: text
+    influence_conversation: false
+    mappings:
+    - type: from_entity
+      entity: risk_level
+
+responses:
+  utter_greet:
+  - text: "Hello! 💰 I'm FinBot — your personal finance buddy. How can I help you achieve your financial goals today?"
+  - text: "Hi there! 🌟 Welcome to FinBot, your smart financial assistant. Ready to take control of your finances?"
+  - text: "Hey! 👋 I'm FinBot, here to help you with budgeting, investing, saving, and all things money. What would you like to explore?"
+
+  utter_goodbye:
+  - text: "Goodbye! 💰 Keep saving and investing wisely. Remember, small steps lead to big financial success!"
+  - text: "Take care! 🌟 Keep building those healthy money habits. I'm here whenever you need financial guidance!"
+  - text: "See you later! 📈 Stay committed to your financial goals. Every rupee saved and invested counts!"
+
+  utter_you_are_welcome:
+  - text: "You're welcome! 😊 Happy to help with your financial journey. Any other money questions?"
+  - text: "Glad I could help! 💪 Financial planning is a marathon, not a sprint. What else can I assist with?"
+  - text: "My pleasure! 🎯 Building wealth takes time and patience. Anything else you'd like to know?"
+
+  utter_iamabot:
+  - text: "Yes, I'm FinBot! 🤖 I'm your AI-powered financial assistant created to help you make smart money decisions. Pretty cool, right?"
+  - text: "Absolutely! I'm FinBot, an intelligent chatbot specialized in personal finance. Think of me as your 24/7 financial advisor!"
+
+  utter_help_overview:
+  - text: |
+      I can help you with a wide range of financial topics! 💼
+      
+      💰 **Budgeting**: Create budgets, track expenses, 50/30/20 rule
+      📈 **Investing**: Stock market basics, SIPs, portfolio planning
+      🏦 **Savings**: Emergency funds, saving strategies, goal planning
+      💳 **Loans & Credit**: EMI calculations, credit scores, loan advice
+      🏠 **Insurance**: Life, health, property insurance planning
+      📊 **Tax Planning**: Tax-saving investments, deductions
+      💱 **Currency**: Live currency conversion
+      🎓 **Student Finance**: College budgeting, education loans
+      🚀 **Business**: Startup funding, business finances
+      
+      Just ask me anything like "help me budget 25000 salary" or "convert 100 USD to INR"!
+
+  utter_budget_tips:
+  - text: |
+      Here are proven budgeting strategies! 📊
+      
+      🎯 **50/30/20 Rule**: 50% needs, 30% wants, 20% savings
+      📱 **Track Everything**: Record all expenses for 30 days
+      🏦 **Automate Savings**: Set up automatic transfers
+      🛒 **Smart Shopping**: Make lists, compare prices
+      ⚡ **Emergency Fund**: Build 3-6 months of expenses
+      📈 **Invest Surplus**: Put extra money to work
+      
+      Want me to create a personalized budget? Just tell me your monthly income!
+
+  utter_expense_tracking:
+  - text: |
+      Smart expense tracking methods! 📝
+      
+      📱 **Apps**: Use Walnut, ET Money, Money View, or Excel
+      🏷️ **Categories**: Needs, wants, savings, investments
+      📊 **50/30/20 Split**: Track against budget percentages
+      💳 **Digital Payments**: Easier to track than cash
+      📅 **Weekly Review**: Check spending patterns
+      🔍 **Find Leaks**: Identify unnecessary expenses
+      
+      Start with just 7 days of tracking - you'll be surprised what you discover!
+
+  utter_investment_basics:
+  - text: |
+      Investment fundamentals for beginners! 📈
+      
+      🏦 **Start Simple**: Emergency fund → Mutual funds → Stocks
+      💼 **Diversify**: Don't put all eggs in one basket
+      ⏰ **Time Factor**: Start early, compound works magic
+      📊 **Risk vs Return**: Higher returns = higher risk
+      💰 **SIP Strategy**: Systematic Investment Plans reduce risk
+      🎯 **Goal-based**: Different goals need different investments
+      
+      **Beginner Portfolio**: 60% Large cap funds, 30% Mid cap, 10% International
+      
+      Ready to start? I can suggest SIP amounts based on your income!
+
+  utter_sip_planning:
+  - text: |
+      SIP (Systematic Investment Plan) Guide! 🔄
+      
+      💡 **What is SIP**: Fixed amount invested monthly in mutual funds
+      📅 **Rupee Cost Averaging**: Buy more units when prices low, less when high
+      🎯 **Minimum Start**: ₹500/month in many funds
+      📈 **Suggested Split**: 
+         • Large Cap: 40-50%
+         • Mid Cap: 20-30%
+         • Small Cap: 10-15%
+         • International: 10-20%
+      
+      ⏰ **15-year SIP of ₹5000**: Could become ₹25+ lakhs (12% returns)
+      
+      Tell me your monthly investable amount for personalized SIP planning!
+
+  utter_saving_methods:
+  - text: |
+      Proven money-saving strategies! 💰
+      
+      🍽️ **Food**: Cook at home, meal prep, avoid food waste
+      🚗 **Transport**: Public transport, carpooling, cycling
+      💡 **Utilities**: LED bulbs, unplug devices, optimal AC usage
+      🛒 **Shopping**: Compare prices, use coupons, buy in bulk
+      📱 **Subscriptions**: Cancel unused services, family plans
+      🏠 **Housing**: Choose optimal location vs cost
+      
+      💡 **Pay Yourself First**: Save 20% before any spending
+      🎯 **Automate**: Direct transfers to savings account
+      
+      Small savings of ₹200/day = ₹73,000/year + interest!
+
+  utter_loan_advice:
+  - text: |
+      Smart loan strategies! 💳
+      
+      📊 **Check Credit Score**: 750+ gets best rates
+      🏠 **Home Loan**: Longest tenure, lowest rates (7-9%)
+      🚗 **Car Loan**: 8-12% rates, consider used cars
+      🎓 **Education Loan**: Government schemes, tax benefits
+      💼 **Personal Loan**: Highest rates (11-24%), use wisely
+      
+      💡 **EMI Rule**: Total EMIs shouldn't exceed 40% of income
+      ⚡ **Prepayment**: Even ₹1000 extra saves thousands in interest
+      
+      📋 **Before Taking Loan**:
+      • Compare rates from 3+ banks
+      • Read all terms carefully
+      • Consider opportunity cost
+
+  utter_credit_score_advice:
+  - text: |
+      Credit Score Improvement Guide! 📈
+      
+      💳 **Payment History (35%)**: Never miss EMI/credit card payments
+      📊 **Credit Utilization (30%)**: Keep below 30% of credit limit
+      ⏰ **Credit Age (15%)**: Keep old cards active
+      🔄 **Credit Mix (10%)**: Mix of cards, loans is good
+      📝 **New Credit (10%)**: Don't apply for multiple cards quickly
+      
+      🎯 **Quick Wins**:
+      • Pay bills before due date
+      • Keep credit utilization under 10%
+      • Check report quarterly for errors
+      
+      🏦 **Free Credit Score**: CIBIL, Experian, CRIF, Equifax
+      
+      Score 750+ = Best loan rates and credit card offers!
+
+  utter_market_analysis:
+  - text: |
+      Market Trends & Investment Timing! 📊
+      
+      📈 **Bull Market**: Rising prices, investor optimism
+      📉 **Bear Market**: Falling prices, great buying opportunity
+      🎯 **SIP Advantage**: Averages out market volatility
+      ⚡ **Don't Time**: "Time in market > Timing the market"
+      
+      🔍 **Key Indicators**:
+      • P/E Ratios: Below 22 = reasonable valuation
+      • Economic growth, inflation, interest rates
+      • Global events impact
+      
+      💡 **Current Strategy**: Continue SIPs, increase during market falls
+      
+      Remember: Short-term volatility is normal, focus on long-term goals!
+
+  utter_student_finance_tips:
+  - text: |
+      Student Financial Success Guide! 🎓
+      
+      💰 **Budget Essentials**: Tuition, books, food, transport
+      📱 **Track Expenses**: Use apps like Walnut or simple Excel
+      🍽️ **Save on Food**: Cook, meal prep, campus cafeteria
+      📚 **Textbooks**: Buy used, rent, digital versions
+      💳 **Credit Building**: Get student credit card, pay full amount
+      
+      💼 **Income Sources**: Part-time jobs, internships, tutoring
+      🏦 **Student Accounts**: Zero balance, education loan benefits
+      📈 **Start Investing**: Even ₹500/month SIP builds wealth
+      
+      🎯 **Graduate Debt-Free**: Budget tight, work part-time, apply for scholarships!
+
+  utter_business_finance_advice:
+  - text: |
+      Business & Startup Finance Tips! 🚀
+      
+      💼 **Separate Accounts**: Personal vs business finances
+      📊 **Cash Flow**: Track income and expenses daily
+      💰 **Emergency Fund**: 6-12 months of business expenses
+      📈 **Reinvest Profits**: Grow before taking large salaries
+      
+      🏦 **Funding Options**:
+      • Bootstrap with savings
+      • Friends & family
+      • Angel investors
+      • Bank loans (after establishing credit)
+      
+      📝 **Essential Records**: Invoices, receipts, tax documents
+      💡 **Tax Benefits**: Business expenses, depreciation
+      
+      Start lean, grow gradually, and always keep cash reserves!
+
+  utter_crypto_advice:
+  - text: |
+      Cryptocurrency Investment Guide! ₿
+      
+      ⚠️ **High Risk**: Only invest what you can afford to lose
+      📊 **Allocation**: Maximum 5-10% of total portfolio
+      💼 **Start With**: Bitcoin, Ethereum (established coins)
+      🔐 **Security**: Use reputable exchanges, enable 2FA
+      
+      🎯 **Indian Context**:
+      • 30% tax on crypto gains
+      • 1% TDS on transactions
+      • No set-off against other income
+      
+      💡 **Better Alternatives**: 
+      • Gold ETFs
+      • International mutual funds
+      • REITs
+      
+      Remember: Crypto is speculative, not an investment!
+
+  utter_real_estate_advice:
+  - text: |
+      Real Estate Investment Strategy! 🏠
+      
+      🏠 **Primary Home**: Buy when you can afford 20% down payment
+      📈 **Investment Property**: Research location, rental yields
+      💰 **Total Cost**: Registration, stamp duty, maintenance
+      🏦 **Home Loan**: Compare rates, prefer shortest affordable tenure
+      
+      💡 **Buy vs Rent Calculator**:
+      • If buying cost > 20x annual rent = Rent is better
+      • Consider opportunity cost of down payment
+      
+      📊 **Real Estate Returns**: Historically 8-10% annually
+      📈 **REITs Alternative**: Real estate investment without property hassles
+      
+      Location, location, location - the three rules of real estate!
+
+  utter_financial_literacy:
+  - text: |
+      Financial Literacy Fundamentals! 📚
+      
+      💰 **Money Basics**: Earn, Save, Invest, Protect
+      📊 **Compound Interest**: 8th wonder of the world
+      🎯 **Goal Setting**: SMART financial goals
+      📈 **Investment Pyramid**: Emergency fund → Debt funds → Equity → Alternatives
+      
+      🧠 **Key Concepts**:
+      • Inflation erodes purchasing power
+      • Diversification reduces risk
+      • Time is your biggest asset
+      • Emergency fund prevents debt
+      
+      📱 **Learn More**: Zerodha Varsity, ET Money blogs, YouTube channels
+      
+      Financial education is the best investment you can make!
+
+  utter_financial_tools:
+  - text: |
+      Recommended Financial Apps & Tools! 📱
+      
+      💰 **Budgeting**: Walnut, ET Money, Money View
+      📈 **Investing**: Zerodha, Groww, Paytm Money
+      🏦 **Banking**: All major bank apps, Google Pay
+      📊 **Portfolio Tracking**: Kuvera, INDmoney
+      💳 **Credit Score**: CIBIL, Paisabazaar
+      
+      🔧 **Calculators**:
+      • SIP, EMI, retirement calculators
+      • Tax planning tools
+      • Insurance need calculators
+      
+      📚 **Education**: Zerodha Varsity, YouTube finance channels
+      
+      Start with budgeting app + investment platform + bank app!
+
+  utter_investment_encouragement:
+  - text: "Excellent! 🌟 Starting your investment journey is the best decision. Remember, every expert was once a beginner!"
+  - text: "Great choice! 🎯 Time and consistency are your best friends in investing. You're on the right path!"
+
+  utter_loan_encouragement:
+  - text: "Smart thinking! 💡 Understanding loans before taking them shows financial maturity. Knowledge is power!"
+  - text: "Well planned! 📊 Taking loans responsibly can actually help build wealth. You're asking the right questions!"
+
+  utter_alternative_suggestions:
+  - text: |
+      No worries! Here are other ways I can help:
+      
+      💰 Budget planning and expense tracking
+      🏦 Savings strategies and emergency fund
+      💱 Currency conversion and market updates
+      🎓 Student finance and education planning
+      🏠 Insurance and loan guidance
+      
+      What interests you most?
+
+  utter_grading_criteria:
+  - text: |
+      🎓 **FinBot Assessment Criteria**:
+      
+      ✅ **Functionality (40%)**: All financial features working
+      ✅ **User Experience (25%)**: Conversational flow quality  
+      ✅ **Technical Implementation (20%)**: Code quality and architecture
+      ✅ **Financial Accuracy (15%)**: Correct calculations and advice
+      
+      **Bonus Points**: Real-world applicability, comprehensive features, error handling
+      
+      Focus on creating a genuinely helpful financial assistant!
+
+actions:
+  - action_budget_calculator
+  - action_currency_convert
+  - action_portfolio_advisor
+  - action_retirement_calculator
+  - action_emergency_fund_calculator
+  - action_savings_goal_planner
+  - action_emi_calculator
+  - action_tax_calculator
+  - action_insurance_calculator
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true
